@@ -45,6 +45,7 @@ function App() {
       <div>
         <input placeholder='todoを入力' onChange={(e)=>setText(e.target.value)} value={text}/>
         <button onClick={handleAdd}>追加</button>
+        <button>aaa</button>
         
       </div>
       <div>
